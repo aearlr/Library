@@ -16,10 +16,10 @@ img {
 }
 
 .nav__container {
-    display: flex;
+    width: 100%;
     max-width: 1200px;
     padding: 0 24px;
-    width: 100%;
+    display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 0 auto;
@@ -32,7 +32,6 @@ img {
 .logo {
     width: 160px;
 }
-
 ul {
     display: flex;
 }
@@ -78,11 +77,25 @@ header {
     height: 100%;
     display: flex;
     flex-direction: column;
+    justify-content: space-around;
 }
 
 h1 {
     font-size: 56px;
-    color:#7342d6
+    color:#7342d6;
     margin-bottom: 24px;
     text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.btn {
+    background-color:#7342d6;
+    color: white;
+    padding: 12px 24px;
+    font-size: 20px;
 }
